@@ -1,5 +1,3 @@
-# Configuration
-
 There are two files to be modified in the `config` directory:
 - `badwords.json`
 - `responses.json`
