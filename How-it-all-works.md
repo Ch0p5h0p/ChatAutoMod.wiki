@@ -15,3 +15,6 @@ Given a word, iterate the following steps over each character:
 4. Append to a string
 
 *Note: when you compile, it's done as case insensitive*
+
+## Shortcomings
+In order to stop words such as "class" from being detected as "ass", I've implemented a rule in the lookahead and lookbehind that requires a separator between words to separate words that should be blocked from words that shouldn't. This DOES mean, however, that strings such as "unfuckingbelievable" will not be picked up. Moderators are still necessary, but a large weight is taken off their shoulders. Also: due to this rule, "fucking" and other words will not be picked up unless they're put into the `badwords.json` specifically. In this same vein, you can avoid the "unfuckingbelievable" problem by adding it to your `badwords.json`.
