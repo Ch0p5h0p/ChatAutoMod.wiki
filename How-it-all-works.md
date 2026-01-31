@@ -1,5 +1,3 @@
-# How it all works
-
 Basically, all this does is take in words and make a highly complex regex string to be applied to text. Not exactly complex.
 
 ## Inner workings
